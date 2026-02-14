@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spectrum 2026 | College Fest</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+</style>
+
+</head>
+<body class="font-sans bg-gradient-to-br from-purple-50 via-pink-50 to-orange-50 text-gray-800">
+
+    
+    <!-- ================= HERO ================= -->
+     
+<section class="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-r from-purple-600 via-pink-500 to-orange-500 text-white">
+
+    <h1 class="text-6xl md:text-8xl font-extrabold mb-6 bg-gradient-to-r from-yellow-300 via-pink-300 to-blue-300 bg-clip-text text-transparent drop-shadow-lg">
+    SPECTRUM 2026
+</h1>
+
+    <p class="text-xl md:text-2xl mb-4 max-w-2xl font-semibold">
+        7 Days. 7 Colors. Infinite Expression.
+    </p>
+
+    <p class="text-lg md:text-xl mb-8">
+        A week-long celebration of culture, creativity & competition.
+    </p>
+
+    <div class="mb-10 text-lg md:text-xl font-semibold space-y-2">
+    <p>📅 One Week Fest | 🕙 10 AM – 4 PM</p>
+    <p>📍 Venue: Aryabhatta Auditorium, E-Block, Silver Oak Institute. </p>
+</div>
+
+<!-- Countdown -->
+<div class="mb-8">
+    <p class="text-lg md:text-xl font-semibold mb-4">
+        ⏳ Event Starts In:
+    </p>
+    <div id="countdown" class="flex justify-center gap-6 text-2xl md:text-3xl font-bold">
+        <div><span id="days">00</span><p class="text-sm">Days</p></div>
+        <div><span id="hours">00</span><p class="text-sm">Hours</p></div>
+        <div><span id="minutes">00</span><p class="text-sm">Minutes</p></div>
+        <div><span id="seconds">00</span><p class="text-sm">Seconds</p></div>
+    </div>
+</div>
+
+
+    <a href="#register"
+       class="bg-white text-purple-700 px-10 py-4 rounded-full font-bold text-lg hover:scale-110 transform transition duration-300 shadow-2xl">
+       Register Now
+    </a>
+
+</section>
+
+<div class="h-1 w-full bg-gradient-to-r from-purple-500 via-pink-500 via-orange-500 via-yellow-500 via-green-500 via-blue-500 to-red-500"></div>
+
+
+<!-- ================= ABOUT ================= -->
+<section class="relative py-20 px-6 md:px-12 overflow-hidden">
+
+    <!-- Background Blobs -->
+    <div class="absolute -top-32 -left-32 w-96 h-96 bg-pink-400 opacity-30 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-purple-400 opacity-30 rounded-full blur-3xl"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 bg-white/80 backdrop-blur-md rounded-2xl shadow-xl p-10 md:p-14 max-w-4xl mx-auto text-center">
+
+        <h2 class="text-3xl md:text-4xl font-bold mb-6 text-purple-700">
+            About Spectrum
+        </h2>
+
+        <p class="text-lg text-gray-700 leading-relaxed">
+            Spectrum is a 7-day cultural celebration that brings together talent, creativity, and passion under one stage. From dance and drama to photography and traditional celebrations, each day represents a unique color of expression, giving students a vibrant platform to showcase their skills, confidence, and spirit.
+        </p>
+
+    </div>
+
+</section>
+
+
+<div class="h-1 w-full bg-gradient-to-r from-purple-500 via-pink-500 via-orange-500 via-yellow-500 via-green-500 via-blue-500 to-red-500"></div>
+
+<!-- ================= STATISTICS ================= -->
+<section class="reveal relative py-20 px-6 md:px-12 bg-gradient-to-r from-purple-50 to-pink-50 text-center overflow-hidden">
+
+    <div class="absolute -top-32 -left-32 w-96 h-96 bg-purple-300 opacity-30 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-32 -right-32 w-96 h-96 bg-pink-300 opacity-30 rounded-full blur-3xl"></div>
+
+
+    <h2 class="text-3xl md:text-4xl font-bold mb-12 text-purple-700">
+        Spectrum in Numbers
+    </h2>
+
+    <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+
+        <div>
+            <h3 id="stat1" class="text-4xl font-extrabold text-purple-600">0</h3>
+            <p class="mt-2 text-gray-600">Days of Celebration</p>
+        </div>
+
+        <div>
+            <h3 id="stat2" class="text-4xl font-extrabold text-pink-600">0</h3>
+            <p class="mt-2 text-gray-600">Exciting Events</p>
+        </div>
+
+        <div>
+            <h3 id="stat3" class="text-4xl font-extrabold text-orange-600">0</h3>
+            <p class="mt-2 text-gray-600">Participants</p>
+        </div>
+
+        <div>
+            <h3 id="stat4" class="text-4xl font-extrabold text-blue-600">0</h3>
+            <p class="mt-2 text-gray-600">Volunteers</p>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="h-1 w-full bg-gradient-to-r from-purple-500 via-pink-500 via-orange-500 via-yellow-500 via-green-500 via-blue-500 to-red-500"></div>
+
+
+<!-- ================= HIGHLIGHTS ================= -->
+<section class="reveal relative py-20 px-6 md:px-12 overflow-hidden">
+
+    <div class="absolute top-10 -left-32 w-96 h-96 bg-yellow-300 opacity-30 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 -right-32 w-96 h-96 bg-orange-300 opacity-30 rounded-full blur-3xl"></div>
+
+
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-purple-700">
+        Event Highlights
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Dance -->
+        <div class="p-8 rounded-2xl bg-gradient-to-br from-pink-100 to-purple-100 shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-1 transform transition duration-300">
+            <h3 class="text-xl font-bold mb-3">💃 Dance Performances</h3>
+            <p>High-energy performances that set the stage on fire.</p>
+        </div>
+
+        <!-- Acting -->
+        <div class="p-8 rounded-2xl bg-gradient-to-br from-purple-100 to-blue-100 shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-1 transform transition duration-300">
+            <h3 class="text-xl font-bold mb-3">🎭 Acting & Drama</h3>
+            <p>Theatrical storytelling and expressive stage acts.</p>
+        </div>
+
+        <!-- Snap Story -->
+        <div class="p-8 rounded-2xl bg-gradient-to-br from-yellow-100 to-orange-100 shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-1 transform transition duration-300">
+            <h3 class="text-xl font-bold mb-3">📸 Snap-Story</h3>
+            <p>Capture the “Colors of Spectrum” through mobile photography.</p>
+        </div>
+
+        <!-- Creative Arts -->
+        <div class="p-8 rounded-2xl bg-gradient-to-br from-blue-100 to-teal-100 shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-1 transform transition duration-300">
+            <h3 class="text-xl font-bold mb-3">🎨 Creative Arts</h3>
+            <p>Live painting and sketching competitions.</p>
+        </div>
+
+        <!-- Traditional Day -->
+        <div class="p-8 rounded-2xl bg-gradient-to-br from-orange-100 to-pink-100 shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-1 transform transition duration-300">
+            <h3 class="text-xl font-bold mb-3">👑 Traditional Day</h3>
+            <p>Celebrate culture, attire, and heritage.</p>
+        </div>
+
+        <!-- Group Competitions -->
+        <div class="p-8 rounded-2xl bg-gradient-to-br from-green-100 to-blue-100 shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-1 transform transition duration-300">
+            <h3 class="text-xl font-bold mb-3">🤝 Group Competitions</h3>
+            <p>Team-based challenges and collaborative performances.</p>
+        </div>
+
+        <!-- Grand Finale -->
+        <div class="p-8 rounded-2xl bg-gradient-to-br from-red-100 to-pink-100 shadow-md hover:shadow-xl hover:-translate-y-2 transform transition duration-300 md:col-span-3">
+            <h3 class="text-xl font-bold mb-3 text-center">🏆 Grand Finale & Prize Distribution</h3>
+            <p class="text-center">Celebrate achievements and close Spectrum with unforgettable moments.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="h-1 w-full bg-gradient-to-r from-purple-500 via-pink-500 via-orange-500 via-yellow-500 via-green-500 via-blue-500 to-red-500"></div>
+
+<!-- ================= SCHEDULE ================= -->
+<section class="reveal relative py-20 px-6 md:px-12 overflow-hidden bg-gradient-to-r from-purple-50 via-pink-50 to-orange-50">
+
+    <div class="absolute -top-32 right-20 w-96 h-96 bg-blue-300 opacity-30 rounded-full blur-3xl"></div>
+<div class="absolute bottom-10 left-20 w-96 h-96 bg-green-300 opacity-30 rounded-full blur-3xl"></div>
+
+
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-purple-700">
+        7 Days of Spectrum
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Day 1 -->
+        <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-xl hover:-translate-y-2 transform transition duration-300 border-t-4 border-purple-500">
+            <h3 class="font-bold text-lg mb-2">Day 1</h3>
+            <h4 class="font-semibold mb-2">Opening Ceremony + Dance</h4>
+            <p class="text-gray-600 text-sm mb-3">Kickstart Spectrum with energetic performances and inauguration.</p>
+            <p class="font-semibold text-purple-600">🕙 10 AM – 4 PM</p>
+        </div>
+
+        <!-- Day 2 -->
+        <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-xl hover:-translate-y-2 transform transition duration-300 border-t-4 border-pink-500">
+            <h3 class="font-bold text-lg mb-2">Day 2</h3>
+            <h4 class="font-semibold mb-2">Acting + Drama</h4>
+            <p class="text-gray-600 text-sm mb-3">Theatrical storytelling and expressive stage performances.</p>
+            <p class="font-semibold text-pink-600">🕙 10 AM – 4 PM</p>
+        </div>
+
+        <!-- Day 3 -->
+        <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-xl hover:-translate-y-2 transform transition duration-300 border-t-4 border-orange-500">
+            <h3 class="font-bold text-lg mb-2">Day 3</h3>
+            <h4 class="font-semibold mb-2">Snap-Story</h4>
+            <p class="text-gray-600 text-sm mb-3">Mobile photography contest capturing the “Colors of Spectrum.”</p>
+            <p class="font-semibold text-orange-600">🕙 10 AM – 4 PM</p>
+        </div>
+
+        <!-- Day 4 -->
+        <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-xl hover:-translate-y-2 transform transition duration-300 border-t-4 border-blue-500">
+            <h3 class="font-bold text-lg mb-2">Day 4</h3>
+            <h4 class="font-semibold mb-2">Creative Arts</h4>
+            <p class="text-gray-600 text-sm mb-3">Live painting and sketching competitions.</p>
+            <p class="font-semibold text-blue-600">🕙 10 AM – 4 PM</p>
+        </div>
+
+        <!-- Day 5 -->
+        <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-xl hover:-translate-y-2 transform transition duration-300 border-t-4 border-yellow-500">
+            <h3 class="font-bold text-lg mb-2">Day 5</h3>
+            <h4 class="font-semibold mb-2">Traditional Day</h4>
+            <p class="text-gray-600 text-sm mb-3">Celebrate culture, attire, and heritage.</p>
+            <p class="font-semibold text-yellow-600">🕙 10 AM – 4 PM</p>
+        </div>
+
+        <!-- Day 6 -->
+        <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-xl hover:-translate-y-2 transform transition duration-300 border-t-4 border-green-500">
+            <h3 class="font-bold text-lg mb-2">Day 6</h3>
+            <h4 class="font-semibold mb-2">Group Competitions</h4>
+            <p class="text-gray-600 text-sm mb-3">Team-based challenges and collaborative performances.</p>
+            <p class="font-semibold text-green-600">🕙 10 AM – 4 PM</p>
+        </div>
+
+        <!-- Day 7 -->
+        <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-xl hover:-translate-y-2 transform transition duration-300 border-t-4 border-red-500 md:col-span-3 text-center">
+            <h3 class="font-bold text-lg mb-2">Day 7</h3>
+            <h4 class="font-semibold mb-2">Grand Finale & Prize Distribution</h4>
+            <p class="text-gray-600 text-sm mb-3">Celebrate achievements and conclude Spectrum with unforgettable moments.</p>
+            <p class="font-semibold text-red-600">🕙 10 AM – 4 PM</p>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="h-1 w-full bg-gradient-to-r from-purple-500 via-pink-500 via-orange-500 via-yellow-500 via-green-500 via-blue-500 to-red-500"></div>
+
+<!-- ================= GALLERY ================= -->
+<section class="reveal relative py-20 px-6 md:px-12 overflow-hidden">
+
+    <div class="absolute top-0 right-0 w-80 h-80 bg-pink-300 opacity-40 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-80 h-80 bg-purple-300 opacity-40 rounded-full blur-3xl"></div>
+
+
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-purple-700">
+        Gallery
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+        <!-- Image 1 -->
+        <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+            <img src="assets/dance.jpg"
+                 class="w-full h-72 object-cover group-hover:scale-110 transform transition duration-500">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                <p class="text-white text-lg font-semibold">Dance</p>
+            </div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+            <img src="assets/acting-&-drama.jpg"
+                 class="w-full h-72 object-cover group-hover:scale-110 transform transition duration-500">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                <p class="text-white text-lg font-semibold">Theatrical Expressions</p>
+            </div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+            <img src="assets/snap-story.jpg"
+                 class="w-full h-72 object-cover group-hover:scale-110 transform transition duration-500">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                <p class="text-white text-lg font-semibold">Colors of Spectrum</p>
+            </div>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+            <img src="assets/creative-arts.jpg"
+                 class="w-full h-72 object-cover group-hover:scale-110 transform transition duration-500">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                <p class="text-white text-lg font-semibold">Creative Canvas</p>
+            </div>
+        </div>
+
+        <!-- Image 5 -->
+        <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+            <img src="assets/traditional-day.jpg"
+                 class="w-full h-72 object-cover group-hover:scale-110 transform transition duration-500">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                <p class="text-white text-lg font-semibold">Traditional Elegance</p>
+            </div>
+        </div>
+
+        <!-- Image 6 -->
+        <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+            <img src="assets/grand-finale.jpg"
+                 class="w-full h-72 object-cover group-hover:scale-110 transform transition duration-500">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                <p class="text-white text-lg font-semibold">Grand Finale Energy</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="h-1 w-full bg-gradient-to-r from-purple-500 via-pink-500 via-orange-500 via-yellow-500 via-green-500 via-blue-500 to-red-500"></div>
+
+<!-- ================= WHY JOIN ================= -->
+<section class="reveal relative py-20 px-6 md:px-12 bg-gradient-to-r from-purple-50 to-orange-50 text-center overflow-hidden">
+
+    <div class="absolute top-0 right-0 w-96 h-96 bg-orange-300 opacity-30 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-yellow-300 opacity-30 rounded-full blur-3xl"></div>
+
+
+    <h2 class="text-3xl md:text-4xl font-bold mb-12 text-purple-700">
+        Why Join Spectrum?
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+
+        <div class="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-1 transform transition duration-300">
+            <h3 class="text-xl font-bold mb-3">🌟 Showcase Talent</h3>
+            <p>Step onto the stage and express your creativity with confidence.</p>
+        </div>
+
+        <div class="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-1 transform transition duration-300">
+            <h3 class="text-xl font-bold mb-3">🏆 Win Exciting Prizes</h3>
+            <p>Compete, perform, and earn recognition for your passion.</p>
+        </div>
+
+        <div class="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-1 transform transition duration-300">
+            <h3 class="text-xl font-bold mb-3">🎭 Celebrate Creativity</h3>
+            <p>Experience 7 days filled with culture, color, and unforgettable memories.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="h-1 w-full bg-gradient-to-r from-purple-500 via-pink-500 via-orange-500 via-yellow-500 via-green-500 via-blue-500 to-red-500"></div>
+
+<!-- ================= REGISTER CTA ================= -->
+<section id="register" class="py-24 px-6 text-center bg-gradient-to-r from-purple-600 via-pink-500 to-orange-500 text-white">
+
+    <h2 class="text-4xl md:text-5xl font-black mb-6">
+        Ready to Show Your True Colors?
+    </h2>
+
+    <p class="text-lg md:text-xl mb-10 max-w-2xl mx-auto">
+        Join Spectrum 2026 and be part of a vibrant celebration of talent, passion, and creativity.
+    </p>
+
+    <a href="#"
+       class="bg-white text-purple-700 px-10 py-4 rounded-full font-bold text-lg hover:scale-110 transform transition duration-300 shadow-2xl">
+        Register Now
+    </a>
+
+</section>
+
+<div class="h-1 w-full bg-gradient-to-r from-purple-500 via-pink-500 via-orange-500 via-yellow-500 via-green-500 via-blue-500 to-red-500"></div>
+
+<!-- ================= REGISTRATION FORM ================= -->
+<section id="register" class="reveal relative py-20 px-6 md:px-12 bg-gradient-to-r from-purple-50 to-pink-50 overflow-hidden">
+
+    <div class="absolute -top-32 right-20 w-96 h-96 bg-purple-400 opacity-30 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-20 w-96 h-96 bg-pink-300 opacity-30 rounded-full blur-3xl"></div>
+
+
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-purple-700">
+        Register for Spectrum 2026
+    </h2>
+
+    <div class="relative z-10 max-w-3xl mx-auto bg-white rounded-2xl shadow-xl p-10">
+
+
+        <form id="registrationForm" class="space-y-6">
+
+            <!-- Name -->
+            <div>
+                <label class="block font-semibold mb-2">Full Name</label>
+                <input type="text" placeholder="Enter your name"
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-400">
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label class="block font-semibold mb-2">Email Address</label>
+                <input type="email" placeholder="Enter your email"
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-400">
+            </div>
+
+            <!-- Event Selection -->
+            <div>
+                <label class="block font-semibold mb-2">Select Event</label>
+                <select class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-400">
+                    <option>Dance Performances</option>
+                    <option>Acting & Drama</option>
+                    <option>Snap-Story Photography</option>
+                    <option>Creative Arts</option>
+                    <option>Traditional Day</option>
+                    <option>Group Competitions</option>
+                </select>
+            </div>
+
+            <!-- Success Message -->
+<p id="successMessage" 
+   class="text-green-600 font-semibold text-center hidden transition-all duration-500 opacity-0 translate-y-2">
+   🎉 Registration submitted successfully!
+</p>
+
+
+
+            <!-- Submit -->
+            <div class="text-center">
+                <button type="submit"
+    class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-full font-bold hover:scale-105 active:scale-95 transform transition duration-300 shadow-lg">
+                    Submit Registration
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<div class="h-1 w-full bg-gradient-to-r from-purple-500 via-pink-500 via-orange-500 via-yellow-500 via-green-500 via-blue-500 to-red-500"></div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gray-900 text-gray-300 py-12 px-6">
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 text-center md:text-left">
+
+        <!-- Column 1 -->
+        <div>
+            <h3 class="text-white text-2xl font-bold mb-3">
+                Spectrum 2026
+            </h3>
+            <p class="text-gray-400">
+                A vibrant 7-day celebration of culture, creativity, and passion.
+            </p>
+        </div>
+
+        <!-- Column 2 -->
+        <div>
+            <h4 class="text-white font-semibold mb-3">
+                Event Details
+            </h4>
+            <p>📍 Aryabhatta Auditorium</p>
+            <p>🕙 10 AM – 4 PM</p>
+            <p>📅 One Week Cultural Fest</p>
+        </div>
+
+        <!-- Column 3 -->
+        <div>
+            <h4 class="text-white font-semibold mb-3">
+                Contact Us
+            </h4>
+            <p>📧 spectrum2026@college.edu</p>
+
+            <div class="flex justify-center md:justify-start gap-4 mt-4 text-xl">
+                <a href="#" class="hover:text-pink-400 transition">🌐</a>
+                <a href="#" class="hover:text-purple-400 transition">📞</a>
+                <a href="#" class="hover:text-orange-400 transition">📧</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Line -->
+    <div class="text-center text-gray-500 text-sm mt-10">
+        © 2026 Spectrum. All Rights Reserved.
+    </div>
+
+</footer>
+
+
+
+
+<script>
+const eventDate = new Date("February 25, 2026 10:00:00").getTime();
+
+const timer = setInterval(function () {
+
+    const now = new Date().getTime();
+    const distance = eventDate - now;
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("days").innerText = days;
+    document.getElementById("hours").innerText = hours;
+    document.getElementById("minutes").innerText = minutes;
+    document.getElementById("seconds").innerText = seconds;
+
+    if (distance < 0) {
+        clearInterval(timer);
+        document.getElementById("countdown").innerHTML = "🎉 Spectrum Has Started!";
+    }
+
+}, 1000);
+</script>
+
+<script>
+function animateCounter(id, target, duration) {
+    let start = 0;
+    const element = document.getElementById(id);
+    const increment = target / (duration / 16);
+
+    const counter = setInterval(() => {
+        start += increment;
+        if (start >= target) {
+            element.innerText = target + "+";
+            clearInterval(counter);
+        } else {
+            element.innerText = Math.floor(start);
+        }
+    }, 16);
+}
+
+let statsAnimated = false;
+
+window.addEventListener("scroll", function () {
+    const statsSection = document.getElementById("stat1").parentElement.parentElement.parentElement;
+    const sectionTop = statsSection.getBoundingClientRect().top;
+    const windowHeight = window.innerHeight;
+
+    if (!statsAnimated && sectionTop < windowHeight - 100) {
+        animateCounter("stat1", 7, 1000);
+        animateCounter("stat2", 15, 1200);
+        animateCounter("stat3", 300, 1500);
+        animateCounter("stat4", 20, 1000);
+        statsAnimated = true;
+    }
+});
+</script>
+
+<script>
+document.getElementById("registrationForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // stop page reload
+
+    const name = this.querySelector('input[type="text"]').value.trim();
+    const email = this.querySelector('input[type="email"]').value.trim();
+    const event = this.querySelector('select').value;
+
+    if (name === "" || email === "") {
+        alert("⚠ Please fill all required fields!");
+        return;
+    }
+
+    // Show success message
+    const successMsg = document.getElementById("successMessage");
+successMsg.classList.remove("hidden");
+setTimeout(() => {
+    successMsg.classList.remove("opacity-0", "translate-y-2");
+    successMsg.classList.add("opacity-100", "translate-y-0");
+}, 10);
+
+    // Optional: Clear form
+    this.reset();
+
+    // Optional: Hide success message after 3 seconds
+    setTimeout(() => {
+        successMsg.classList.add("opacity-0", "translate-y-2");
+setTimeout(() => {
+    successMsg.classList.add("hidden");
+}, 500);
+    }, 3000);
+});
+</script>
+
+<script>
+document.querySelectorAll("#registrationForm input, #registrationForm select")
+.forEach(field => {
+    field.addEventListener("input", () => {
+        field.classList.add("ring-2", "ring-purple-400");
+    });
+});
+</script>
+
+</body>
+</html>
